@@ -314,7 +314,7 @@ const QRGenerator = () => {
                 excavate: true,
               }}
             />
-            {showWatermark && (
+            {/* {showWatermark && (
               <div
                 className="absolute inset-0 flex items-center justify-center bg-gray-300 backdrop-blur-sm bg-opacity-75"
                 style={{
@@ -328,7 +328,7 @@ const QRGenerator = () => {
                   QR AND CARDS WATERMARK
                 </p>
               </div>
-            )}
+            )} */}
           </div>
 
 
